@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Визуальное программирование</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div id="blocks">
+    <h3>Блоки</h3>
+    <span>Перетащите блоки в "программу"</span>
+    <div class="block" draggable="true" data-type="move">Двигаться вперёд</div>
+    <div class="block" draggable="true" data-type="turn">Повернуть</div>
+    <div class="block" draggable="true" data-type="repeat">Повторить 5 раз</div>
+    <div class="block" draggable="true" data-type="if">Если стена → повернуть</div>
+</div>
+
+<div id="workspace">
+    <h3>Программа</h3>
+    <div id="dropzone" class="dropzone" style="min-height: 300px;"></div>
+    <button id="run-btn">▶ Запустить</button>
+</div>
+
+<div id="simulation">
+    <h3>Симуляция</h3>
+    <canvas id="canvas" width="250" height="250" style="background:#fff;border:1px solid #000;"></canvas>
+
+    <h3>Проект</h3>
+    <input id="project-name" placeholder="Имя проекта">
+    <button onclick="saveProject()">💾 Сохранить</button>
+    <button onclick="loadProject()">📥 Загрузить</button>
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

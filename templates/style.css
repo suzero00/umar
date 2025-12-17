@@ -1,0 +1,71 @@
+body {
+    display: flex;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+}
+
+#blocks, #workspace, #simulation {
+    padding: 15px;
+    overflow-y: auto;
+    border-right: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+#blocks { width: 220px; background: #f9f9f9; }
+#workspace { flex: 1; background: #fff; border-left: 2px solid #eee; border-right: 2px solid #eee; }
+#simulation { width: 300px; background: #f9f9f9; }
+
+.block {
+    padding: 10px 15px;
+    background: #d0e1ff;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: grab;
+    border: 1px solid #7aa7ff;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.block:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.dropzone {
+    border: 2px dashed #aaa;
+    border-radius: 10px;
+    padding: 10px;
+    min-height: 300px;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.dropzone.dragover {
+    background: #e6f7ff;
+    border-color: #3399ff;
+}
+
+#run-btn, button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #3399ff;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#run-btn:hover, button:hover {
+    background: #2673cc;
+}
+
+input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: calc(100% - 20px);
+    margin-bottom: 10px;
+}
